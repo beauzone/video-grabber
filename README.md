@@ -30,4 +30,4 @@ The app checks this repository's release feed and offers updates in-app. Browser
 
 ## Support
 
-Open an issue on this repository for bugs or questions about the released builds.
+Issues are not enabled on this repository. Support for the released builds is handled through Video Grabber's own channels.
